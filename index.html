@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Batch Processing Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>⚙️ Batch Processing System</h1>
+        <p>Distributed Job Monitoring Dashboard</p>
+    </header>
+
+    <main>
+
+        <!-- Create Job -->
+        <section class="card">
+            <h2>Create Job</h2>
+            <button onclick="createJob()">Start New Batch Job</button>
+            <p id="jobId"></p>
+        </section>
+
+        <!-- Job Status -->
+        <section class="card">
+            <h2>Job Status</h2>
+            <button onclick="getStatus()">Refresh Status</button>
+            <p id="statusText"></p>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+        </section>
+
+        <!-- Resume -->
+        <section class="card">
+            <h2>Recovery</h2>
+            <button class="resume-btn" onclick="resumeJob()">Resume Job</button>
+        </section>
+
+    </main>
+
+</body>
+<script src="script.js"></script>
+
+</html>
